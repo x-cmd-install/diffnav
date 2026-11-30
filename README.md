@@ -47,12 +47,12 @@ Total: **7,632** lines of code across **46** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 3 | 6 | 0 | 4 | 6 |
-| last60d | 2026-09-30 | 2 | 6 | 8 | 1 | 6 | 13 |
-| 90d | 2026-08-31 | 2 | 6 | 8 | 1 | 8 | 15 |
-| last180d | 2026-06-02 | 3 | 12 | 9 | 5 | 9 | 26 |
-| 360d | 2025-12-04 | 13 | 63 | 11 | 18 | 25 | 95 |
-| last720d | 2024-12-09 | 15 | 68 | 11 | 19 | 28 | 104 |
+| 30d | 2026-10-31 | 0 | 3 | 6 | 0 | 4 | 6 |
+| last60d | 2026-10-01 | 2 | 6 | 8 | 1 | 6 | 13 |
+| 90d | 2026-09-01 | 2 | 6 | 8 | 1 | 8 | 15 |
+| last180d | 2026-06-03 | 3 | 12 | 9 | 5 | 9 | 26 |
+| 360d | 2025-12-05 | 13 | 63 | 11 | 18 | 25 | 95 |
+| last720d | 2024-12-10 | 15 | 68 | 11 | 19 | 28 | 104 |
 
 ## Release assets
 
@@ -68,6 +68,16 @@ Total: **7,632** lines of code across **46** files in the top 5 languages.
 | [diffnav_Windows_i386.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Windows_i386.zip) | 4.9 MiB | `native/win/x64` |
 | [diffnav_Windows_x86_64.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Windows_x86_64.zip) | 5.1 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/diffnav). **8** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.13.1` | ✅ latest |
+| Homebrew | `0.13.1` | ✅ latest |
+| Nix unstable | `0.13.1` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for diffnav lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `diffnav` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +87,4 @@ Install metadata for diffnav lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T05:57:25Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T06:36:15Z._
