@@ -14,11 +14,11 @@ x install diffnav
 
 ## Code insight
 
-Total: **7,632** lines of code across **46** files in the top 5 languages.
+Total: **8,184** lines of code across **48** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,073 | 609 | 938 | 41 |
+| Go | 7,625 | 650 | 989 | 43 |
 | Json | 422 | 0 | 0 | 2 |
 | Yaml | 109 | 1 | 19 | 1 |
 | Bitbake | 26 | 0 | 5 | 1 |
@@ -32,27 +32,27 @@ Total: **7,632** lines of code across **46** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.13.1` (2026-10-27)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-04
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 1,651 · **Forks**: 56 · **Open issues**: 67 · **Contributors**: 14
+- **Stars**: 1,652 · **Forks**: 56 · **Open issues**: 67 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 83 · **Open PRs**: 11 · **Closed issues**: 36 · **Open issues**: 31 · **Commits**: 173
+- **Releases**: 23 · **Merged PRs**: 84 · **Open PRs**: 10 · **Closed issues**: 36 · **Open issues**: 31 · **Commits**: 174
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 3 | 6 | 0 | 4 | 6 |
-| last60d | 2026-10-05 | 2 | 5 | 7 | 1 | 6 | 13 |
-| 90d | 2026-09-05 | 2 | 6 | 8 | 1 | 7 | 15 |
-| last180d | 2026-06-07 | 3 | 12 | 9 | 5 | 9 | 26 |
-| 360d | 2025-12-09 | 13 | 63 | 11 | 18 | 25 | 95 |
-| last720d | 2024-12-14 | 15 | 68 | 11 | 19 | 28 | 104 |
+| 30d | 2026-11-04 | 0 | 4 | 5 | 0 | 4 | 7 |
+| last60d | 2026-10-05 | 2 | 6 | 6 | 1 | 6 | 14 |
+| 90d | 2026-09-05 | 2 | 7 | 7 | 1 | 7 | 16 |
+| last180d | 2026-06-07 | 3 | 13 | 8 | 5 | 9 | 27 |
+| 360d | 2025-12-09 | 13 | 64 | 10 | 18 | 25 | 96 |
+| last720d | 2024-12-14 | 15 | 69 | 10 | 19 | 28 | 105 |
 
 ## Release assets
 
@@ -68,16 +68,6 @@ Total: **7,632** lines of code across **46** files in the top 5 languages.
 | [diffnav_Windows_i386.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Windows_i386.zip) | 4.9 MiB | `native/win/x64` |
 | [diffnav_Windows_x86_64.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Windows_x86_64.zip) | 5.1 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **14** distros on [repology.org](https://repology.org/project/diffnav). **9** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.13.1` | ✅ latest |
-| Homebrew | `0.13.1` | ✅ latest |
-| Nix unstable | `0.13.1` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for diffnav lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `diffnav` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +77,4 @@ Install metadata for diffnav lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:00:34Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T13:08:36Z._
