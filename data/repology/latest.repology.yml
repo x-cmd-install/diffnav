@@ -1,10 +1,3 @@
-- repo: homebrew
-  srcname: diffnav
-  visiblename: diffnav
-  version: 0.13.1
-  origversion: null
-  status: newest
-  summary: Git diff pager based on delta but with a file tree
 - repo: arch
   subrepo: extra
   srcname: diffnav
@@ -16,6 +9,13 @@
   summary: git diff pager based on delta but with a file tree, à la GitHub
   licenses:
     - MIT
+- repo: homebrew
+  srcname: diffnav
+  visiblename: diffnav
+  version: 0.13.1
+  origversion: null
+  status: newest
+  summary: Git diff pager based on delta but with a file tree
 - repo: homebrew
   srcname: diffnav
   visiblename: diffnav
@@ -114,7 +114,7 @@
     - mail@beyermatthias.de
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: diffnav
   visiblename: diffnav
   version: 0.13.1
@@ -125,15 +125,15 @@
     - mail@beyermatthias.de
   licenses:
     - MIT
-- repo: parabola
-  subrepo: extra
+- repo: nix_unstable
   srcname: diffnav
-  binname: diffnav
   visiblename: diffnav
-  version: 0.13.0
-  origversion: 0.13.0-1
-  status: outdated
-  summary: git diff pager based on delta but with a file tree, à la GitHub
+  version: 0.13.1
+  origversion: null
+  status: newest
+  summary: Git diff pager based on delta but with a file tree, à la GitHub
+  maintainers:
+    - mail@beyermatthias.de
   licenses:
     - MIT
 - repo: scoop
