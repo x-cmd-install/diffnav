@@ -31,7 +31,7 @@ Total: **8,184** lines of code across **48** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.13.1` (2026-10-27)
+- **Latest**: `v0.14.0` (2026-12-06)
 - **Last commit**: 2026-12-04
 - **Assets in release**: 9
 
@@ -41,32 +41,32 @@ Total: **8,184** lines of code across **48** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 23 · **Merged PRs**: 84 · **Open PRs**: 10 · **Closed issues**: 36 · **Open issues**: 32 · **Commits**: 174
+- **Releases**: 24 · **Merged PRs**: 84 · **Open PRs**: 10 · **Closed issues**: 36 · **Open issues**: 32 · **Commits**: 174
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 4 | 3 | 0 | 4 | 7 |
-| last60d | 2026-10-07 | 1 | 6 | 6 | 1 | 7 | 13 |
-| 90d | 2026-09-07 | 2 | 7 | 7 | 1 | 8 | 16 |
-| last180d | 2026-06-09 | 3 | 13 | 8 | 5 | 10 | 27 |
-| 360d | 2025-12-11 | 13 | 64 | 10 | 18 | 26 | 96 |
-| last720d | 2024-12-16 | 15 | 69 | 10 | 19 | 29 | 105 |
+| 30d | 2026-11-07 | 1 | 4 | 3 | 0 | 4 | 7 |
+| last60d | 2026-10-08 | 2 | 6 | 6 | 1 | 7 | 13 |
+| 90d | 2026-09-08 | 3 | 7 | 7 | 1 | 8 | 16 |
+| last180d | 2026-06-10 | 4 | 13 | 8 | 5 | 10 | 27 |
+| 360d | 2025-12-12 | 14 | 64 | 10 | 18 | 26 | 96 |
+| last720d | 2024-12-17 | 16 | 69 | 10 | 19 | 29 | 105 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [diffnav_0.13.1_checksums.txt](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_0.13.1_checksums.txt) | 744 B | `other` |
-| [diffnav_Darwin_arm64.tar.gz](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Darwin_arm64.tar.gz) | 4.6 MiB | `native/darwin/arm64` |
-| [diffnav_Darwin_x86_64.tar.gz](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Darwin_x86_64.tar.gz) | 5.0 MiB | `native/darwin/x64` |
-| [diffnav_Linux_arm64.tar.gz](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Linux_arm64.tar.gz) | 4.5 MiB | `native/linux/arm64` |
-| [diffnav_Linux_i386.tar.gz](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Linux_i386.tar.gz) | 4.7 MiB | `native/linux/x86` |
-| [diffnav_Linux_x86_64.tar.gz](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Linux_x86_64.tar.gz) | 4.9 MiB | `native/linux/x64` |
-| [diffnav_Windows_arm64.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Windows_arm64.zip) | 4.5 MiB | `native/win/arm64` |
-| [diffnav_Windows_i386.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Windows_i386.zip) | 4.9 MiB | `native/win/x64` |
-| [diffnav_Windows_x86_64.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.13.1/diffnav_Windows_x86_64.zip) | 5.1 MiB | `native/win/x64` |
+| [diffnav_0.14.0_checksums.txt](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_0.14.0_checksums.txt) | 744 B | `other` |
+| [diffnav_Darwin_arm64.tar.gz](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Darwin_arm64.tar.gz) | 4.9 MiB | `native/darwin/arm64` |
+| [diffnav_Darwin_x86_64.tar.gz](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Darwin_x86_64.tar.gz) | 5.3 MiB | `native/darwin/x64` |
+| [diffnav_Linux_arm64.tar.gz](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Linux_arm64.tar.gz) | 4.7 MiB | `native/linux/arm64` |
+| [diffnav_Linux_i386.tar.gz](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Linux_i386.tar.gz) | 5.0 MiB | `native/linux/x86` |
+| [diffnav_Linux_x86_64.tar.gz](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Linux_x86_64.tar.gz) | 5.2 MiB | `native/linux/x64` |
+| [diffnav_Windows_arm64.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_arm64.zip) | 4.8 MiB | `native/win/arm64` |
+| [diffnav_Windows_i386.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_i386.zip) | 5.2 MiB | `native/win/x64` |
+| [diffnav_Windows_x86_64.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_x86_64.zip) | 5.3 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -77,4 +77,4 @@ Install metadata for diffnav lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T06:07:55Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T06:36:51Z._
