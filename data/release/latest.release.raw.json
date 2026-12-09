@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 744,
       "digest": "sha256:c1da838243880272c5475b490b95b8b56bba3d52fe7c1d0b35aa3fb41fc9e515",
-      "download_count": 21,
+      "download_count": 29,
       "created_at": "2026-12-04T11:16:54Z",
       "updated_at": "2026-12-04T11:16:54Z",
       "browser_download_url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_0.14.0_checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5096059,
       "digest": "sha256:6d0ff024dc4bf52427583072d561dd4d3558702bcc7fedfecbbbd68160638391",
-      "download_count": 191,
+      "download_count": 232,
       "created_at": "2026-12-04T11:16:51Z",
       "updated_at": "2026-12-04T11:16:52Z",
       "browser_download_url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Darwin_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 5516905,
       "digest": "sha256:b22dce2d4f37fbdf7be6a7f8f5d356fa4ac5071d06502975f3d47d5076595f2c",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-12-04T11:16:51Z",
       "updated_at": "2026-12-04T11:16:52Z",
       "browser_download_url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Darwin_x86_64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4901426,
       "digest": "sha256:e6feb81920791ed11cdd0c57c8d525abb1b1167126951da3a294110f2a75fbf2",
-      "download_count": 17,
+      "download_count": 40,
       "created_at": "2026-12-04T11:16:53Z",
       "updated_at": "2026-12-04T11:16:53Z",
       "browser_download_url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Linux_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 5222676,
       "digest": "sha256:558e8e53ca1ff5fc15a2216f5fc40fceecda65c72df7bced76ff8486ce290a38",
-      "download_count": 5,
+      "download_count": 7,
       "created_at": "2026-12-04T11:16:51Z",
       "updated_at": "2026-12-04T11:16:52Z",
       "browser_download_url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Linux_i386.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 5429877,
       "digest": "sha256:3ed8f2a7111e5c8e2ff241b119e857809dff26802a4206558872e7e88206a160",
-      "download_count": 69,
+      "download_count": 127,
       "created_at": "2026-12-04T11:16:53Z",
       "updated_at": "2026-12-04T11:16:54Z",
       "browser_download_url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Linux_x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 4991567,
       "digest": "sha256:09dc7b82e5159f6f7f68ef1db90bfdd7564acb9ef9bbbc3cd46b852a4949415f",
-      "download_count": 22,
+      "download_count": 24,
       "created_at": "2026-12-04T11:16:53Z",
       "updated_at": "2026-12-04T11:16:54Z",
       "browser_download_url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_arm64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 5469748,
       "digest": "sha256:c1876e39f831207af6e6418ac2a0653a6022d3ed61a1128e0428d6180b1fbf55",
-      "download_count": 13,
+      "download_count": 15,
       "created_at": "2026-12-04T11:16:53Z",
       "updated_at": "2026-12-04T11:16:53Z",
       "browser_download_url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_i386.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 5605170,
       "digest": "sha256:4ff73926de387da9726962f540cf19f3008e9201230e9094972993fb567afe92",
-      "download_count": 56,
+      "download_count": 73,
       "created_at": "2026-12-04T11:16:51Z",
       "updated_at": "2026-12-04T11:16:52Z",
       "browser_download_url": "https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_x86_64.zip"
