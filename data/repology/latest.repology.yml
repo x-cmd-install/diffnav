@@ -128,9 +128,9 @@
 - repo: nix_unstable
   srcname: diffnav
   visiblename: diffnav
-  version: 0.13.1
+  version: 0.14.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Git diff pager based on delta but with a file tree, à la GitHub
   maintainers:
     - mail@beyermatthias.de
