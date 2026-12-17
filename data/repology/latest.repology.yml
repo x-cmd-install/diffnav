@@ -1,3 +1,14 @@
+- repo: nix_stable_25_05
+  srcname: diffnav
+  visiblename: diffnav
+  version: 0.3.1
+  origversion: null
+  status: outdated
+  summary: Git diff pager based on delta but with a file tree, à la GitHub
+  maintainers:
+    - amesgen@amesgen.de
+  licenses:
+    - MIT
 - repo: arch
   subrepo: extra
   srcname: diffnav
@@ -27,9 +38,9 @@
   srcname: textproc/diffnav
   binname: diffnav
   visiblename: diffnav
-  version: 0.13.1
+  version: 0.14.0
   origversion: null
-  status: outdated
+  status: newest
   summary: A git diff pager based on delta but with a file tree, à la GitHub.
   maintainers:
     - herbygillot@github
@@ -74,17 +85,6 @@
   srcname: diffnav
   visiblename: diffnav
   version: 0.2.8
-  origversion: null
-  status: outdated
-  summary: Git diff pager based on delta but with a file tree, à la GitHub
-  maintainers:
-    - amesgen@amesgen.de
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: diffnav
-  visiblename: diffnav
-  version: 0.3.1
   origversion: null
   status: outdated
   summary: Git diff pager based on delta but with a file tree, à la GitHub
