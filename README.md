@@ -47,12 +47,12 @@ Total: **8,184** lines of code across **48** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 2 | 3 | 0 | 4 | 4 |
-| last60d | 2026-10-21 | 2 | 6 | 6 | 0 | 7 | 10 |
-| 90d | 2026-09-21 | 3 | 7 | 7 | 1 | 7 | 16 |
-| last180d | 2026-06-23 | 4 | 12 | 8 | 3 | 10 | 25 |
-| 360d | 2025-12-25 | 14 | 64 | 10 | 18 | 26 | 96 |
-| last720d | 2024-12-30 | 16 | 69 | 10 | 19 | 29 | 105 |
+| 30d | 2026-11-21 | 1 | 2 | 3 | 0 | 4 | 1 |
+| last60d | 2026-10-22 | 2 | 6 | 6 | 0 | 7 | 7 |
+| 90d | 2026-09-22 | 3 | 7 | 7 | 1 | 7 | 15 |
+| last180d | 2026-06-24 | 4 | 12 | 8 | 3 | 10 | 24 |
+| 360d | 2025-12-26 | 14 | 64 | 10 | 18 | 26 | 96 |
+| last720d | 2024-12-31 | 16 | 69 | 10 | 19 | 29 | 105 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for diffnav lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T03:53:15Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T04:17:52Z._
