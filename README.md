@@ -37,7 +37,7 @@ Total: **8,184** lines of code across **48** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,664 · **Forks**: 59 · **Open issues**: 68 · **Contributors**: 14
+- **Stars**: 1,665 · **Forks**: 59 · **Open issues**: 68 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **8,184** lines of code across **48** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 2 | 3 | 0 | 4 | 2 |
-| last60d | 2026-10-24 | 2 | 5 | 6 | 0 | 6 | 8 |
-| 90d | 2026-09-24 | 3 | 7 | 7 | 1 | 7 | 16 |
-| last180d | 2026-06-26 | 4 | 11 | 8 | 3 | 10 | 25 |
-| 360d | 2025-12-28 | 14 | 64 | 10 | 18 | 26 | 97 |
-| last720d | 2025-01-02 | 16 | 69 | 10 | 19 | 29 | 106 |
+| 30d | 2026-11-24 | 1 | 0 | 3 | 0 | 4 | 2 |
+| last60d | 2026-10-25 | 2 | 5 | 6 | 0 | 6 | 8 |
+| 90d | 2026-09-25 | 3 | 7 | 7 | 1 | 7 | 16 |
+| last180d | 2026-06-27 | 4 | 11 | 8 | 3 | 10 | 25 |
+| 360d | 2025-12-29 | 14 | 64 | 10 | 18 | 26 | 97 |
+| last720d | 2025-01-03 | 16 | 69 | 10 | 19 | 29 | 106 |
 
 ## Release assets
 
@@ -68,6 +68,16 @@ Total: **8,184** lines of code across **48** files in the top 5 languages.
 | [diffnav_Windows_i386.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_i386.zip) | 5.2 MiB | `native/win/x64` |
 | [diffnav_Windows_x86_64.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_x86_64.zip) | 5.3 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **14** distros on [repology.org](https://repology.org/project/diffnav). **4** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.13.1` | ⚠️ outdated |
+| Homebrew | `0.14.0` | ✅ latest |
+| Nix unstable | `0.14.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for diffnav lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `diffnav` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -77,4 +87,4 @@ Install metadata for diffnav lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T04:59:28Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:06:23Z._
