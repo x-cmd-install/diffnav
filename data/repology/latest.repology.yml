@@ -1,22 +1,11 @@
-- repo: nix_stable_25_05
-  srcname: diffnav
-  visiblename: diffnav
-  version: 0.3.1
-  origversion: null
-  status: outdated
-  summary: Git diff pager based on delta but with a file tree, à la GitHub
-  maintainers:
-    - amesgen@amesgen.de
-  licenses:
-    - MIT
 - repo: arch
   subrepo: extra
   srcname: diffnav
   binname: diffnav
   visiblename: diffnav
-  version: 0.13.1
-  origversion: 0.13.1-1
-  status: outdated
+  version: 0.14.0
+  origversion: 0.14.0-1
+  status: newest
   summary: git diff pager based on delta but with a file tree, à la GitHub
   licenses:
     - MIT
@@ -26,13 +15,6 @@
   version: 0.14.0
   origversion: null
   status: newest
-  summary: Git diff pager based on delta but with a file tree
-- repo: homebrew
-  srcname: diffnav
-  visiblename: diffnav
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: Git diff pager based on delta but with a file tree
 - repo: macports
   srcname: textproc/diffnav
@@ -75,9 +57,9 @@
   srcname: diffnav
   binname: diffnav
   visiblename: diffnav
-  version: 0.13.1
-  origversion: 0.13.1-1
-  status: outdated
+  version: 0.14.0
+  origversion: 0.14.0-1
+  status: newest
   summary: git diff pager based on delta but with a file tree, à la GitHub
   licenses:
     - MIT
@@ -85,6 +67,17 @@
   srcname: diffnav
   visiblename: diffnav
   version: 0.2.8
+  origversion: null
+  status: outdated
+  summary: Git diff pager based on delta but with a file tree, à la GitHub
+  maintainers:
+    - amesgen@amesgen.de
+  licenses:
+    - MIT
+- repo: nix_stable_25_05
+  srcname: diffnav
+  visiblename: diffnav
+  version: 0.3.1
   origversion: null
   status: outdated
   summary: Git diff pager based on delta but with a file tree, à la GitHub
@@ -145,3 +138,10 @@
   status: newest
   licenses:
     - MIT
+- repo: homebrew
+  srcname: diffnav
+  visiblename: diffnav
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Git diff pager based on delta but with a file tree
