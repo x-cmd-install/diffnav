@@ -37,7 +37,7 @@ Total: **8,184** lines of code across **48** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,666 · **Forks**: 60 · **Open issues**: 68 · **Contributors**: 14
+- **Stars**: 1,667 · **Forks**: 59 · **Open issues**: 68 · **Contributors**: 14
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **8,184** lines of code across **48** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 0 | 0 | 0 | 1 | 2 |
-| last60d | 2026-10-31 | 1 | 4 | 5 | 0 | 5 | 8 |
-| 90d | 2026-10-01 | 3 | 7 | 7 | 1 | 7 | 16 |
-| last180d | 2026-07-03 | 4 | 11 | 8 | 3 | 10 | 25 |
-| 360d | 2026-01-04 | 14 | 64 | 10 | 18 | 26 | 82 |
-| last720d | 2025-01-09 | 15 | 68 | 10 | 19 | 29 | 102 |
+| 30d | 2026-12-01 | 1 | 0 | 0 | 0 | 1 | 2 |
+| last60d | 2026-11-01 | 1 | 4 | 5 | 0 | 5 | 8 |
+| 90d | 2026-10-02 | 3 | 7 | 6 | 1 | 7 | 16 |
+| last180d | 2026-07-04 | 4 | 11 | 8 | 3 | 10 | 25 |
+| 360d | 2026-01-05 | 14 | 64 | 10 | 18 | 26 | 82 |
+| last720d | 2025-01-10 | 15 | 68 | 10 | 19 | 29 | 102 |
 
 ## Release assets
 
@@ -77,4 +77,4 @@ Install metadata for diffnav lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T05:13:45Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T05:16:43Z._
