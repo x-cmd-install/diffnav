@@ -32,7 +32,7 @@ x install diffnav
 ## 发布
 
 - **最新版本**: `v0.14.0` (2026-12-06)
-- **最近提交**: 2026-12-21
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 9 个
 
 ## 流行度
@@ -41,18 +41,18 @@ x install diffnav
 
 ## 累计统计
 
-- **发布数**: 24 · **已合并 PR**: 84 · **开放 PR**: 10 · **已关闭 issue**: 36 · **开放 issue**: 32 · **提交数**: 175
+- **发布数**: 24 · **已合并 PR**: 84 · **开放 PR**: 10 · **已关闭 issue**: 36 · **开放 issue**: 32 · **提交数**: 176
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 0 | 0 | 0 | 1 | 2 |
-| last60d | 2026-11-01 | 1 | 4 | 5 | 0 | 5 | 8 |
-| 90d | 2026-10-02 | 3 | 7 | 6 | 1 | 7 | 16 |
-| last180d | 2026-07-04 | 4 | 11 | 8 | 3 | 10 | 25 |
-| 360d | 2026-01-05 | 14 | 64 | 10 | 18 | 26 | 82 |
-| last720d | 2025-01-10 | 15 | 68 | 10 | 19 | 29 | 102 |
+| 30d | 2026-12-02 | 1 | 0 | 0 | 0 | 1 | 3 |
+| last60d | 2026-11-02 | 1 | 4 | 5 | 0 | 5 | 9 |
+| 90d | 2026-10-03 | 3 | 7 | 6 | 1 | 7 | 17 |
+| last180d | 2026-07-05 | 4 | 11 | 8 | 3 | 10 | 26 |
+| 360d | 2026-01-06 | 14 | 60 | 10 | 18 | 26 | 83 |
+| last720d | 2025-01-11 | 15 | 68 | 10 | 19 | 29 | 103 |
 
 ## Release 资产
 
@@ -68,6 +68,16 @@ x install diffnav
 | [diffnav_Windows_i386.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_i386.zip) | 5.2 MiB | `native/win/x64` |
 | [diffnav_Windows_x86_64.zip](https://github.com/dlvhdr/diffnav/releases/download/v0.14.0/diffnav_Windows_x86_64.zip) | 5.3 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/diffnav) 上共有 **14** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**7** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Arch | `0.14.0` | ✅ latest |
+| Homebrew | `0.14.0` | ✅ latest |
+| Nix unstable | `0.14.0` | ✅ latest |
+
 ## 改进这些数据
 
 diffnav 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `diffnav` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -77,4 +87,4 @@ diffnav 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T05:16:44Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T05:40:00Z._
